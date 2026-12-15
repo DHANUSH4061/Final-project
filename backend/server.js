@@ -11,7 +11,7 @@ const port = Number(process.env.PORT) || 5050;
 
 app.get("/", (_req, res) => {
   res.send('WELCOME TO THE SERVER')
-
+};
 app.get("/health", (_req, res) => {
   const connected = mongoose.connection.readyState === 1;
   res.status(connected ? 200 : 503).json({
