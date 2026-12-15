@@ -2,6 +2,6 @@
   "name": "conditional-escalation",
   "private": true,
   "scripts": {
-    "dev": "npm --prefix frontend run dev"
+    "dev": "npm --prefix backend run dev"
   }
 }
