@@ -102,9 +102,9 @@ Create or update a Render **Web Service** with these settings:
 
 | Setting | Value |
 | --- | --- |
-| Root Directory | `backend` |
-| Build Command | `npm install` |
-| Start Command | `npm start` |
+| Root Directory | Leave blank (repository root) |
+| Build Command | `yarn install` |
+| Start Command | `yarn start` |
 
 Set `MONGO_URI` to your MongoDB connection string and `JWT_SECRET` to a long, private value in the service's environment variables. Render provides `PORT` automatically.
 
