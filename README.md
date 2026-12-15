@@ -96,6 +96,18 @@ npm run dev
 
 The API listens on `http://localhost:5050` by default.
 
+## Deploy to Render
+
+Create or update a Render **Web Service** with these settings:
+
+| Setting | Value |
+| --- | --- |
+| Root Directory | `backend` |
+| Build Command | `npm install` |
+| Start Command | `npm start` |
+
+Set `MONGO_URI` to your MongoDB connection string and `JWT_SECRET` to a long, private value in the service's environment variables. Render provides `PORT` automatically.
+
 ## Configuration
 
 | Variable | Purpose | Example |
