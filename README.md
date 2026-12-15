@@ -108,6 +108,8 @@ Create or update a Render **Web Service** with these settings:
 
 Set `MONGO_URI` to your MongoDB connection string and `JWT_SECRET` to a long, private value in the service's environment variables. Render provides `PORT` automatically.
 
+The API binds to `PORT` before connecting to MongoDB and retries failed initial connections. Database-backed endpoints return `503` until MongoDB is available. `GET /health` returns `200` when the database is connected and `503` otherwise; use `/health` as Render's health-check path if you configure one. Confirm the Atlas cluster is running and its network access list allows Render's outbound IP ranges.
+
 ## Configuration
 
 | Variable | Purpose | Example |
